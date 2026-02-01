@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#4D4D4D"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth is disabled. Please enable it to continue."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_gravity="center" />
+
+        <Button
+            android:id="@+id/btn_enable_bluetooth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Open Setting"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#4D4D4D"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</RelativeLayout>

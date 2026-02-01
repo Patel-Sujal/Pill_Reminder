@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="country_codes">
+        <item>+91 (IN)</item>
+        <item>+1 (US)</item>
+        <item>+44 (UK)</item>
+        <item>+61 (AU)</item>
+        <item>+81 (JP)</item>
+        <item>+49 (DE)</item>
+        <!-- add more as needed -->
+    </string-array>
+</resources>

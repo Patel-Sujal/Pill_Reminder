@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+
+    <!-- Background circle/rectangle -->
+    <path
+        android:pathData="M0,0h60v60h-60z"
+        android:fillColor="#4D4D4D"
+        android:fillType="nonZero"/>
+
+    <!-- White Up Arrow -->
+    <path
+        android:pathData="M30,18L20,30h20L30,18z"
+        android:fillColor="#FFFFFF"/>
+</vector>

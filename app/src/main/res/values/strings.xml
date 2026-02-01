@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HnC</string>
+
+    <!-- Footer text with bold styling -->
+    <string name="footer_text" formatted="true">
+        Already have an Account? <b>Login here!</b>
+    </string>
+
+    <string name="footer2_text" formatted="true">
+        Don’t have an account?  <b>Register here!</b>
+    </string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
